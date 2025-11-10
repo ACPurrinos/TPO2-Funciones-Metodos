@@ -13,8 +13,7 @@ El objetivo es aplicar funciones, métodos de arrays (`forEach`, `map`, `filter`
 
 ---
 
-##  Contenido del proyecto
-Los ejercicios se encuentran implementados en el archivo [`index.js`](./index.js) y pueden ejecutarse desde el navegador abriendo [`index.html`](./index.html).
+
 
 ### Ejercicios:
 1. **Calcular área de un rectángulo**  
@@ -33,14 +32,14 @@ Los ejercicios se encuentran implementados en el archivo [`index.js`](./index.js
 
 ##  Repositorio del proyecto
 Código completo disponible en GitHub:  
-🔗 [https://github.com/andrea-purrinos/TPO2-Funciones-Metodos](https://github.com/acpurrinos/TPO2-Funciones-Metodos)
+https://github.com/ACPurrinos/TPO2-Funciones-Metodos
 
 ---
 
+##  Contenido del proyecto
+Los ejercicios se encuentran implementados en el archivo [`index.js`](./index.js) y pueden ejecutarse desde la consola de VSCode o desde el navegador abriendo [`index.html`](./index.html).
 
-Claro, acá tenés todo en un solo bloque de texto listo para copiar y pegar:
 
----
 
 ## Notas sobre la ejecución del proyecto
 
